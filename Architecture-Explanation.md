@@ -8,17 +8,17 @@ The architecture of SEEKER is designed to provide a seamless and efficient data 
 
 4. **Index Creation**: An essential process for efficient data retrieval, index creation organizes and indexes datasets for quick and accurate query responses.
 
-5. **Dataset Database and Cache Database**: The primary storage for datasets and a secondary cache to speed up frequent queries, ensuring quick access to data.
+5. **Dataset Database and Cache Database** (Not Developed yet): The primary storage for datasets and a secondary cache to speed up frequent queries, ensuring quick access to data.
 
 6. **Query Processor**: Central to the search functionality, the query processor interprets and executes user queries, interfacing with other components to retrieve and process data.
 
-7. **Parser-Tokenizer**: This component breaks down user queries into manageable tokens, aiding in the accurate interpretation and processing of searches.
+7. **Parser-Tokenizer** (Not Developed yet): This component breaks down user queries into manageable tokens, aiding in the accurate interpretation and processing of searches.
 
 8. **Seeker Service Modules**: These modules provide various services to support data retrieval and processing, including search algorithms and relevance scoring.
 
-9. **Dataset Relevance Algorithm**: This algorithm evaluates the relevance of search results based on user queries, providing a scored list of results.
+9. **Dataset Relevance Algorithm** (Not Developed yet): This algorithm evaluates the relevance of search results based on user queries, providing a scored list of results.
 
-10. **Quality Evaluator**: Ensures the quality and accuracy of search results, enhancing the reliability of the system.
+10. **Quality Evaluator** (Not Developed yet): Ensures the quality and accuracy of search results, enhancing the reliability of the system.
 
 11. **Data Visualization/Ranking**: The final component presents the search results in a visually appealing and ranked format, aiding in data interpretation and decision-making.
 
